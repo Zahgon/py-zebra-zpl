@@ -28,9 +28,4 @@ class Printable(object):
 
 
     def _check_attributes(self):
-        if not self.data:
-            raise ValueError('no data given')
-        if not self.orientation in ['N','R','I','B']:
-            raise ValueError(f'invalid orientation value {self.orientation}')
-        if not self.justification in ['L','C','R','J']:
-            raise ValueError(f'invalid justification value {self.justification}')
+        pass
